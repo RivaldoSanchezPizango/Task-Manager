@@ -1,0 +1,70 @@
+schema: spec-driven
+
+project:
+  name: 01-task-manager
+  owner_project_key: rival
+  root: C:\Users\rival\Proyectos\01-task-manager
+  learning_goal: Backend-only Java Spring Boot Task Manager API for portfolio.
+  scope:
+    backend_only: true
+    frontend: false
+
+artifact_store:
+  mode: openspec
+
+review:
+  chained_pr_strategy: ask-always
+  review_budget_lines: 400
+
+context: |
+  Current stack: Empty project directory; no Spring Boot, Java, Maven, Gradle, CI, lint, or test files detected yet.
+  Intended direction: Backend-only Java Spring Boot Task Manager API for portfolio.
+  Architecture: Not established yet.
+  Testing: No test runner detected yet; Strict TDD is unavailable until project bootstrap adds a Java test runner.
+  Style: Generated artifacts/code default to English. Orchestrator summaries should explain decisions in Spanish.
+
+testing:
+  strict_tdd: false
+  status: unavailable
+  reason: No Java project or test runner exists yet.
+  runner: null
+  test_command: ""
+  build_command: ""
+  coverage: null
+  linter: null
+  type_checker: null
+  formatter: null
+  capabilities:
+    unit_tests: unavailable
+    integration_tests: unavailable
+    api_tests: unavailable
+    coverage_report: unavailable
+
+rules:
+  proposal:
+    - Keep scope backend-only; do not create frontend artifacts.
+    - Include rollback plan for risky changes.
+    - Explain decisions for Rivaldo in Spanish in orchestrator summaries.
+  specs:
+    - Use Given/When/Then for scenarios.
+    - Use RFC 2119 keywords (MUST, SHALL, SHOULD, MAY).
+    - Keep generated specs and artifacts in English unless explicitly requested otherwise.
+  design:
+    - Document architecture decisions with rationale.
+    - Favor portfolio-quality backend API design over shortcuts.
+  tasks:
+    - Group by phase and use hierarchical numbering.
+    - Keep tasks completable in one session.
+    - Respect the 400-line review budget; ask before chained PR strategy decisions.
+  apply:
+    tdd: false
+    test_command: ""
+    rules:
+      - Follow existing code patterns once the Java project is bootstrapped.
+      - Do not create frontend code.
+  verify:
+    test_command: ""
+    build_command: ""
+    coverage_threshold: 0
+  archive:
+    - Warn before merging destructive deltas.

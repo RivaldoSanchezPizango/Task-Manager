@@ -1,0 +1,15 @@
+# Project-local AI artifacts
+.atl/
+
+# Maven / Java build outputs
+target/
+*.class
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+
+# OS metadata
+.DS_Store
+Thumbs.db
